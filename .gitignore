@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Hasil build dan paket
+[Dd]ebug/
+[Rr]elease/
+*.nupkg
+
+# Berkas sementara
+*.log
+Thumbs.db
